@@ -14,6 +14,8 @@
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
 </p>
 
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of swift Playgrounds/Polymorphism.playground/Contents.swift">
+
 ## About
 
 This repository teaches object oriented programming **and** modern Swift through
